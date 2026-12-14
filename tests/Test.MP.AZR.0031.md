@@ -1,4 +1,6 @@
-This check implements APRL recommendation `f0bf9ae6-25a5-974d-87d5-025abec73539`: associate a Network Security Group with eligible subnets. The upstream APRL entry marks this recommendation as automatable. Its query excludes dedicated Gateway, Azure Firewall, Firewall Management, and Route Server subnets. A pass means no findings within that query scope; it is not a workload-level WAF assessment.
+This check implements the APRL recommendation to associate a Network Security Group with eligible subnets. The upstream APRL entry marks this recommendation as automatable. Its query excludes dedicated Gateway, Azure Firewall, Firewall Management, and Route Server subnets. A pass means no findings within that query scope; it is not a workload-level WAF assessment.
+
+NSGs provide subnet-level traffic filtering that can reduce unwanted network access. Their rules should be considered alongside other network controls.
 
 The result detail below shows which resources were found non-compliant and links to the APRL `virtualNetworks` page for related remediation guidance.
 

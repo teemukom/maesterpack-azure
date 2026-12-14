@@ -1,4 +1,8 @@
-﻿This check enforces a strict private-only baseline for MySQL Flexible Servers: any enabled public network access, including firewall-restricted access, fails. Well-Architected guidance permits restricting public access when private-only access doesn't fit the workload, so confirm that this baseline is appropriate before remediation. This is a local custom check, not an automated APRL-mapped check or a universal Well-Architected Framework requirement; apply it according to your organization's baseline and workload requirements.
+﻿Private connectivity reduces the MySQL server's exposure to public network paths. Confirm application and administrative access before restricting public access.
+
+This check enforces a strict private-only baseline for MySQL Flexible Servers: any enabled public network access, including firewall-restricted access, fails. Well-Architected guidance permits restricting public access when private-only access doesn't fit the workload, so confirm that this baseline is appropriate before remediation.
+
+**Local custom check**
 
 ### Remediation action:
 

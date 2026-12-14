@@ -1,4 +1,8 @@
-﻿This check enforces a strict private-only baseline for SQL Servers: any enabled public network access, including firewall-restricted access, fails. Well-Architected guidance permits restricting public access when private-only access doesn't fit the workload, so confirm that this baseline is appropriate before remediation. This is a local custom check, not an automated APRL-mapped check or a universal Well-Architected Framework requirement; apply it according to your organization's baseline and workload requirements.
+﻿Disabling public access reduces the SQL Server's exposure to public network paths. Validate private connectivity for all clients before making the change.
+
+This check enforces a strict private-only baseline for SQL Servers: any enabled public network access, including firewall-restricted access, fails. Well-Architected guidance permits restricting public access when private-only access doesn't fit the workload, so confirm that this baseline is appropriate before remediation.
+
+**Local custom check**
 
 ### Remediation action:
 

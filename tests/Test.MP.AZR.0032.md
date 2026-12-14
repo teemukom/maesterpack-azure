@@ -1,4 +1,6 @@
-This check implements APRL recommendation `69ea1185-19b7-de40-9da1-9e8493547a5c`: protect virtual networks with DDoS Protection. The upstream APRL entry marks this recommendation as automatable. The query identifies virtual networks where DDoS Protection is absent or disabled. A pass means no findings within that query scope; it is not a workload-level WAF assessment.
+This check implements the APRL recommendation to protect virtual networks with DDoS Protection. The upstream APRL entry marks this recommendation as automatable. The query identifies virtual networks where DDoS Protection is absent or disabled. A pass means no findings within that query scope; it is not a workload-level WAF assessment.
+
+Azure DDoS Protection can help mitigate network-layer attacks against protected public endpoints, reducing the risk of service disruption.
 
 The result detail below shows which resources were found non-compliant and links to the APRL `virtualNetworks` page for related remediation guidance.
 

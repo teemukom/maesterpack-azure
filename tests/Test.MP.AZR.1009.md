@@ -1,4 +1,8 @@
-﻿This check enforces a strict private-only baseline for SQL Managed Instances: the public data endpoint must be disabled. Confirm that private VNet connectivity fits the workload before remediation. This is a local custom check, not an automated APRL-mapped check or a universal Well-Architected Framework requirement; apply it according to your organization's baseline and workload requirements.
+﻿Disabling the SQL Managed Instance public data endpoint reduces its public network exposure. Ensure clients can reach the private endpoint before disabling it.
+
+This check enforces a strict private-only baseline for SQL Managed Instances: the public data endpoint must be disabled. Confirm that private VNet connectivity fits the workload before remediation.
+
+**Local custom check**
 
 ### Remediation action:
 

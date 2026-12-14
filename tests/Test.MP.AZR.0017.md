@@ -1,5 +1,7 @@
 This check evaluates one automated **Azure Proactive Resiliency Library v2 (APRL)** recommendation. APRL recommendations relate to Well-Architected Framework guidance, but this test evaluates only the resource condition covered by its Azure Resource Graph query. A pass means no non-compliant resources were found within that query's scope; it is not a workload-level WAF assessment.
 
+Service-managed failover can promote an available region when the write region becomes unavailable, reducing reliance on manual intervention.
+
 The result detail below shows which resources were found non-compliant and links to the APRL recommendation page for remediation guidance.
 
 ### Remediation action:

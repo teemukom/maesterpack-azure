@@ -1,12 +1,12 @@
 {
   "$schema": "https://maester.dev/schemas/maester-pack-guide-1.0.json",
-  "Summary": "63 read-only Azure checks: 38 automated APRL-mapped recommendations and 25 local custom controls using Azure Resource Manager and Resource Graph.",
+  "Summary": "72 read-only Azure checks: 38 automated APRL-mapped recommendations and 34 local custom controls using Azure Resource Manager and Resource Graph.",
   "Prerequisites": [
     {
       "Text": "Maester 3.0 or later and PowerShell 7."
     },
     {
-      "Text": "Azure Reader access to the subscriptions you want to assess. The management-group hierarchy check also requires Reader visibility at the tenant root management group to evaluate the full hierarchy."
+      "Text": "Azure Reader access to the subscriptions you want to assess. The management-group hierarchy check also requires Reader visibility at the tenant root management group to evaluate the full hierarchy. Azure Backup checks also require Reader on every subscription that holds Recovery Services vaults."
     }
   ],
   "Connect": {

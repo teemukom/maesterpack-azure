@@ -1,5 +1,7 @@
 This check evaluates one automated **Azure Proactive Resiliency Library v2 (APRL)** recommendation. APRL recommendations relate to Well-Architected Framework guidance, but this test evaluates only the resource condition covered by its Azure Resource Graph query. A pass means no non-compliant resources were found within that query's scope; it is not a workload-level WAF assessment.
 
+Zone-redundant App Service Plans can reduce the effect of a zone failure on applications hosted by the plan.
+
 The result detail below shows which resources were found non-compliant and links to the APRL recommendation page for remediation guidance.
 
 ### Remediation action:

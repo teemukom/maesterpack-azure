@@ -1,4 +1,8 @@
-Inbound Network Security Group rules should not allow Internet/Any sources to SSH (TCP 22) or RDP (TCP 3389). This custom test checks explicit inbound allow-rule configuration, including port ranges containing either port. It reports the rule settings only; a finding does **not** prove effective network reachability because other network controls may block traffic. This test is not APRL-mapped.
+Broad SSH or RDP allow rules can expose administrative ports to unauthorized access attempts. Actual reachability also depends on the surrounding network controls.
+
+Inbound Network Security Group rules should not allow Internet/Any sources to SSH (TCP 22) or RDP (TCP 3389). This custom test checks explicit inbound allow-rule configuration, including port ranges containing either port. It reports the rule settings only; a finding does **not** prove effective network reachability because other network controls may block traffic.
+
+**Local custom check**
 
 ### Remediation action:
 

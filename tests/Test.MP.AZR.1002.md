@@ -1,4 +1,6 @@
-﻿Storage Accounts should have anonymous blob public access disabled so that blobs cannot be read by unauthenticated users, preventing accidental data exposure from misconfigured container permissions. This is a local custom check, not an automated APRL-mapped check or a universal Well-Architected Framework requirement; apply it according to your organization's baseline and workload requirements.
+﻿Storage Accounts should have anonymous blob public access disabled so that blobs cannot be read by unauthenticated users, preventing accidental data exposure from misconfigured container permissions.
+
+**Local custom check**
 
 ### Remediation action:
 

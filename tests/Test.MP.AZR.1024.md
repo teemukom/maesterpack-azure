@@ -1,4 +1,6 @@
-﻿The management group hierarchy should not exceed four levels below the tenant root group, as deeper nesting increases policy inheritance complexity and makes it harder to understand governance scope assignments. This is a local custom check, not an automated APRL-mapped check or a universal Well-Architected Framework requirement; apply it according to your organization's baseline and workload requirements.
+﻿The management group hierarchy should not exceed four levels below the tenant root group, as deeper nesting increases policy inheritance complexity and makes it harder to understand governance scope assignments.
+
+**Local custom check**
 
 ### Remediation action:
 

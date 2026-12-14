@@ -1,4 +1,8 @@
-Key Vault diagnostic settings should enable the `AuditEvent` log and send it to at least one configured Log Analytics workspace, Storage account, or Event Hub. This custom test accepts any one of these destinations and is not APRL-mapped.
+Key Vault audit logs help teams investigate secret access and management activity, detect suspicious behavior and retain evidence for operational or security reviews.
+
+Key Vault diagnostic settings should enable the `AuditEvent` log and send it to at least one configured Log Analytics workspace, Storage account, or Event Hub. This custom test accepts any one of these destinations.
+
+**Local custom check**
 
 ### Remediation action:
 

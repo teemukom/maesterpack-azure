@@ -1,4 +1,6 @@
-﻿WAF policies for Application Gateway and Front Door should be set to Prevention mode so that malicious requests are actively blocked rather than merely logged, providing real protection for web applications. This is a local custom check, not an automated APRL-mapped check or a universal Well-Architected Framework requirement; apply it according to your organization's baseline and workload requirements.
+﻿WAF policies for Application Gateway and Front Door should be set to Prevention mode so that malicious requests are actively blocked rather than merely logged, providing real protection for web applications.
+
+**Local custom check**
 
 ### Remediation action:
 
