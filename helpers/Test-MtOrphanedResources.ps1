@@ -10,6 +10,8 @@
     - Unassociated Standard SKU Public IP Addresses
     - Empty App Service Plans (zero apps deployed)
     - Managed Disk Snapshots whose source disk no longer exists
+    - Azure Backup items still under active protection for VMs that no longer exist
+      (items with protection stopped are not reported)
 
 .EXAMPLE
     Test-MtOrphanedResources
@@ -122,6 +124,38 @@ Resources
         $queryErrors += "Disk snapshots: $($_.Exception.Message)"
     }
 
+    # --- Azure Backup Items Still Protecting Deleted VMs ---
+    # Items with protection stopped are excluded: keeping their data is usually a deliberate retention decision.
+    try {
+        $backupItemQuery = @"
+recoveryservicesresources
+| where type =~ 'microsoft.recoveryservices/vaults/backupfabrics/protectioncontainers/protecteditems'
+| where properties.dataSourceInfo.datasourceType =~ 'Microsoft.Compute/virtualMachines'
+| where tostring(properties.protectionState) !~ 'ProtectionStopped'
+| project protectedId = tolower(tostring(properties.sourceResourceId)),
+          protectionState = tostring(properties.protectionState),
+          vault = extract(@'(?i)/vaults/([^/]+)/', 1, id),
+          resourceGroup, subscriptionId
+| join kind=leftouter (
+    Resources
+    | where type =~ 'microsoft.compute/virtualmachines'
+    | project vmId = tolower(id)
+) on `$left.protectedId == `$right.vmId
+| where isempty(vmId)
+| project vmName = tostring(split(protectedId, '/')[-1]), vault,
+          protectionState, resourceGroup, subscriptionId
+"@
+        $orphanedBackupItems = Invoke-MtAzureResourceGraphRequest -Query $backupItemQuery
+
+        foreach ($item in $orphanedBackupItems) {
+            $orphanedResources += $item.vmName
+            $resultsMarkdown += "- **[Backup item]** ``$($item.vmName)`` in vault ``$($item.vault)`` ($($item.protectionState)) in ``$($item.resourceGroup)`` (sub: $($item.subscriptionId))`n"
+        }
+    }
+    catch {
+        $queryErrors += "Backup items for deleted VMs: $($_.Exception.Message)"
+    }
+
     $testResult = $orphanedResources.Count -eq 0
 
     if ($testResult) {
@@ -140,6 +174,6 @@ Resources
         $queryErrors | ForEach-Object { $testResultMarkdown += "> - $_`n" }
     }
 
-    Add-MtTestResultDetail -Investigate -Result $testResultMarkdown
+    Add-MtTestResultDetail -Investigate:($orphanedResources.Count -gt 0 -or $queryErrors.Count -gt 0) -Result $testResultMarkdown
     return $testResult
 }

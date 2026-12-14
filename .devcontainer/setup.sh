@@ -15,8 +15,7 @@ Install-Module Az.Accounts `
     -Confirm:$false
 
 Install-Module Maester `
-    -RequiredVersion "3.0.0-rc26" `
-    -AllowPrerelease `
+    -RequiredVersion "3.0.0" `
     -Repository PSGallery `
     -Scope CurrentUser `
     -Force `
