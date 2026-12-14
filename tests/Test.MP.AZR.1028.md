@@ -1,4 +1,6 @@
-Azure Storage accounts should require secure transfer so clients can connect only over HTTPS. This custom test fails when `supportsHttpsTrafficOnly` is false or cannot be confirmed. It is not APRL-mapped; it evaluates the account configuration and does not assess client behavior.
+Requiring secure transfer helps protect Storage data in transit by preventing clients from using unencrypted HTTP connections. This custom test fails when `supportsHttpsTrafficOnly` is false or cannot be confirmed. It evaluates the account configuration and does not assess client behavior.
+
+**Local custom check**
 
 ### Remediation action:
 

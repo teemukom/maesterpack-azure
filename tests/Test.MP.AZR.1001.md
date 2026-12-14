@@ -1,4 +1,6 @@
-﻿Storage Accounts should enforce a minimum TLS version of 1.2 to protect data in transit from attacks targeting legacy TLS vulnerabilities. This is a local custom check, not an automated APRL-mapped check or a universal Well-Architected Framework requirement; apply it according to your organization's baseline and workload requirements.
+﻿Storage Accounts should enforce a minimum TLS version of 1.2 to protect data in transit from attacks targeting legacy TLS vulnerabilities.
+
+**Local custom check**
 
 ### Remediation action:
 

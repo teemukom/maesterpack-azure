@@ -1,4 +1,8 @@
-﻿This check enforces a strict private-only baseline for Cosmos DB: any enabled public network access, including selected-network access, fails. Well-Architected guidance permits restricting public access when private-only access doesn't fit the workload, so confirm that this baseline is appropriate before remediation. This is a local custom check, not an automated APRL-mapped check or a universal Well-Architected Framework requirement; apply it according to your organization's baseline and workload requirements.
+﻿Disabling Cosmos DB public network access reduces exposure through public network paths. Verify that applications can reach the account privately.
+
+This check enforces a strict private-only baseline for Cosmos DB: any enabled public network access, including selected-network access, fails. Well-Architected guidance permits restricting public access when private-only access doesn't fit the workload, so confirm that this baseline is appropriate before remediation.
+
+**Local custom check**
 
 ### Remediation action:
 

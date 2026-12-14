@@ -1,4 +1,6 @@
-﻿Every enabled Azure subscription should have at least one Cost Management budget with alert notifications to ensure no subscription can accumulate unexpected spend without triggering an alert. This is a local custom check, not an automated APRL-mapped check or a universal Well-Architected Framework requirement; apply it according to your organization's baseline and workload requirements.
+﻿Every enabled Azure subscription should have at least one Cost Management budget with alert notifications to ensure no subscription can accumulate unexpected spend without triggering an alert.
+
+**Local custom check**
 
 ### Remediation action:
 

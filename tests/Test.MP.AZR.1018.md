@@ -1,4 +1,6 @@
-﻿Azure Bastion should be deployed with zone redundancy so that secure RDP and SSH access to virtual machines remains available even when a single availability zone experiences an outage. This is a local custom check, not an automated APRL-mapped check or a universal Well-Architected Framework requirement; apply it according to your organization's baseline and workload requirements.
+﻿Azure Bastion should be deployed with zone redundancy so that secure RDP and SSH access to virtual machines remains available even when a single availability zone experiences an outage.
+
+**Local custom check**
 
 ### Remediation action:
 

@@ -1,5 +1,7 @@
 Applicable Azure Storage blob services should enable blob soft delete and, where supported, blob versioning to help recover from accidental deletion or modification. This custom test checks service configuration. Versioning is not evaluated for hierarchical-namespace accounts or account types where Azure does not support it.
 
+**Local custom check**
+
 ### Remediation action:
 
 1. In the [Azure portal](https://portal.azure.com), open the Storage account and select **Data protection**.

@@ -1,5 +1,7 @@
 This check evaluates one automated **Azure Proactive Resiliency Library v2 (APRL)** recommendation. APRL recommendations relate to Well-Architected Framework guidance, but this test evaluates only the resource condition covered by its Azure Resource Graph query. A pass means no non-compliant resources were found within that query's scope; it is not a workload-level WAF assessment.
 
+Soft delete provides a recovery window after a Key Vault or its objects are deleted, reducing the impact of accidental or malicious deletion.
+
 The result detail below shows which resources were found non-compliant and links to the APRL recommendation page for remediation guidance.
 
 ### Remediation action:

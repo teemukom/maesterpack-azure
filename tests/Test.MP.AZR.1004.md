@@ -1,4 +1,8 @@
-﻿This check enforces a strict private-only baseline for Key Vaults: any enabled public network access, including selected-network access, fails. Well-Architected guidance permits restricting public access when private-only access doesn't fit the workload, so confirm that this baseline is appropriate before remediation. This is a local custom check, not an automated APRL-mapped check or a universal Well-Architected Framework requirement; apply it according to your organization's baseline and workload requirements.
+﻿Private network access can reduce the exposure of Key Vault endpoints. Applications and administrators still need appropriate identity permissions and private connectivity.
+
+This check enforces a strict private-only baseline for Key Vaults: any enabled public network access, including selected-network access, fails. Well-Architected guidance permits restricting public access when private-only access doesn't fit the workload, so confirm that this baseline is appropriate before remediation.
+
+**Local custom check**
 
 ### Remediation action:
 

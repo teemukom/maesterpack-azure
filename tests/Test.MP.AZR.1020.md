@@ -1,4 +1,6 @@
-﻿At least one subscription-scoped Azure Cost Management budget should have an enabled alert notification with a configured recipient to provide proactive cost monitoring and prevent unexpected cloud spend from going unnoticed. This is a local custom check, not an automated APRL-mapped check or a universal Well-Architected Framework requirement; apply it according to your organization's baseline and workload requirements.
+﻿At least one subscription-scoped Azure Cost Management budget should have an enabled alert notification with a configured recipient to provide proactive cost monitoring and prevent unexpected cloud spend from going unnoticed.
+
+**Local custom check**
 
 ### Remediation action:
 

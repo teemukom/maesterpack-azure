@@ -1,4 +1,6 @@
-AKS clusters should disable local accounts so cluster authentication uses Microsoft Entra ID and Kubernetes RBAC rather than long-lived local administrator credentials.
+AKS clusters should disable local accounts so cluster authentication uses Microsoft Entra ID and Kubernetes RBAC rather than long-lived local administrator credentials. Local administrator credentials can bypass centralized identity controls; Entra-based access supports more consistent access management and revocation.
+
+**Local custom check**
 
 ### Remediation action:
 

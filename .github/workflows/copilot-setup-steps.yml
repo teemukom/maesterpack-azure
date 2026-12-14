@@ -20,4 +20,4 @@ jobs:
         shell: pwsh
         run: |
           Install-Module Az.Accounts -RequiredVersion '5.5.2' -Scope CurrentUser -Force -Confirm:$false
-          Install-Module Maester -RequiredVersion '3.0.0-rc26' -AllowPrerelease -Scope CurrentUser -Force -Confirm:$false
+          Install-Module Maester -RequiredVersion '3.0.0' -Scope CurrentUser -Force -Confirm:$false

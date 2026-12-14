@@ -1,4 +1,6 @@
-﻿All subscriptions should export the required Activity Log categories to a Log Analytics workspace, Storage Account, or Event Hub so that control-plane operations are available for security monitoring and incident investigation. This is a local custom check, not an automated APRL-mapped check or a universal Well-Architected Framework requirement; apply it according to your organization's baseline and workload requirements.
+﻿All subscriptions should export the required Activity Log categories to a Log Analytics workspace, Storage Account, or Event Hub so that control-plane operations are available for security monitoring and incident investigation.
+
+**Local custom check**
 
 ### Remediation action:
 

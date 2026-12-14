@@ -1,4 +1,8 @@
-Production App Service apps should redirect HTTP requests to HTTPS and require inbound TLS 1.2 or later. This custom test checks production `Microsoft.Web/sites` resources; deployment slots are excluded. It includes App Service web apps and Function Apps. It is not APRL-mapped and does not assess application-level TLS settings or certificates.
+HTTPS and modern TLS help protect application traffic from interception or modification in transit. Confirm that clients support the required TLS version before enforcing it.
+
+Production App Service apps should redirect HTTP requests to HTTPS and require inbound TLS 1.2 or later. This custom test checks production `Microsoft.Web/sites` resources; deployment slots are excluded. It includes App Service web apps and Function Apps. It does not assess application-level TLS settings or certificates.
+
+**Local custom check**
 
 ### Remediation action:
 

@@ -1,4 +1,6 @@
-Azure Container Registry's admin account provides a shared credential with broad registry access. This custom test fails when `adminUserEnabled` is true and is not APRL-mapped.
+Azure Container Registry's admin account provides a shared credential with broad registry access. Shared credentials are difficult to attribute; individual identities make access easier to restrict, audit and revoke. This custom test fails when `adminUserEnabled` is true.
+
+**Local custom check**
 
 ### Remediation action:
 

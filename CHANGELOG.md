@@ -2,6 +2,14 @@
 
 Changes to this pack are recorded here.
 
+## 0.2.0
+
+- Add nine custom read-only checks: active Azure service retirement advisories, AKS Kubernetes version support, App Service certificate expiry, regional vCPU quota headroom, backup vault immutability, VMs stopped but not deallocated, VM Azure Backup protection, and zone-redundant HA for PostgreSQL and MySQL Flexible Servers.
+- Report coverage as "x of y (z %)" for the VM backup, backup vault immutability and Flexible Server HA checks.
+- Behaviour change: MP.AZR.1023 now also reports Azure Backup items still under active protection for virtual machines that no longer exist. Tenants that passed it before may now receive an Investigate result.
+- Explain why individual checks matter in test help, and use concise labels to distinguish local custom checks from APRL-mapped checks.
+- Use Maester 3.0.0 stable for the devcontainer and CI setup.
+
 ## 0.1.1
 
 - Add an automated APRL-mapped check for Azure Container Registry anonymous pull access.

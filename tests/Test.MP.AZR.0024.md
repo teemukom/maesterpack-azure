@@ -1,6 +1,6 @@
-Azure SQL Database active geo-replication creates a secondary database for regional resilience. This check lists replication links for each primary user database and passes only when it finds a caught-up GEO link to a secondary in a different region.
+This check implements the APRL recommendation for SQL Database active geo-replication, marked `automationAvailable: true` in the upstream SQL server catalog. The pack intentionally uses ARM replication links instead of the upstream query's join by database name, which can mistake unrelated same-named databases for replicas. This check supports Reliability guidance but does not assess workload-level WAF compliance.
 
-This is APRL recommendation `74c2491d-048b-0041-a140-935960220e20`, marked `automationAvailable: true` in the upstream SQL server catalog. The pack intentionally uses ARM replication links instead of the upstream query's join by database name, which can mistake unrelated same-named databases for replicas. This check supports Reliability guidance but does not assess workload-level WAF compliance.
+Azure SQL Database active geo-replication creates a secondary database for regional resilience. This check lists replication links for each primary user database and passes only when it finds a caught-up GEO link to a secondary in a different region.
 
 The result detail below identifies primary databases without a qualifying replication link and links to APRL SQL database resiliency guidance.
 

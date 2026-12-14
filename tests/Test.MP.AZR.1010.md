@@ -1,4 +1,8 @@
-﻿This check enforces a strict private-cluster baseline for AKS: the API server must not use a public endpoint. A public API server with authorized IP ranges is a different, more permissive design and still fails this check; confirm that private access fits the operational requirements before remediation. This is a local custom check, not an automated APRL-mapped check or a universal Well-Architected Framework requirement; apply it according to your organization's baseline and workload requirements.
+﻿A private AKS API server limits control-plane access to private network paths, reducing public exposure. The trade-off is that administrators and automation need private connectivity.
+
+This check enforces a strict private-cluster baseline for AKS: the API server must not use a public endpoint. A public API server with authorized IP ranges is a different, more permissive design and still fails this check; confirm that private access fits the operational requirements before remediation.
+
+**Local custom check**
 
 ### Remediation action:
 
