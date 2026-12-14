@@ -2,7 +2,7 @@
 
 Changes to this pack are recorded here.
 
-## Unreleased
+## 0.2.0
 
 - Add nine custom read-only checks: active Azure service retirement advisories, AKS Kubernetes version support, App Service certificate expiry, regional vCPU quota headroom, backup vault immutability, VMs stopped but not deallocated, VM Azure Backup protection, and zone-redundant HA for PostgreSQL and MySQL Flexible Servers.
 - Report coverage as "x of y (z %)" for the VM backup, backup vault immutability and Flexible Server HA checks.
